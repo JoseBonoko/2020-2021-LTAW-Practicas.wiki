@@ -1,4 +1,4 @@
-Situar aquí enlace a la pagina principal
+https://github.com/JoseBonoko/2020-2021-LTAW-Practicas
 
 ## Documentación
 
