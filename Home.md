@@ -1,5 +1,5 @@
 # Bienvenidos a la wiki de LTWA de Jose  
-![](portada.jpg)  
+![](https://github.com/JoseBonoko/2020-2021-LTAW-Practicas/blob/main/P0/portada.jpg)  
 
 ## Índice  
 * [CV](#CV)  
