@@ -3,8 +3,8 @@
 ## Índice  
 * [CV](#CV)  
 * [Equipo](#Equipo)  
-  * [Descripción técnica](#Descripción técnica)  
-  * [Otros datos](#Otros datos)  
+  * [Descripción técnica](#Descripción-técnica)  
+  * [Otros datos](#Otros-datos)  
 * [Enlaces](#Enlaces)  
 * [Licencia](#Licencia)  
 
