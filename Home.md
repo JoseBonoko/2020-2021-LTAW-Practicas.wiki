@@ -1,29 +1,29 @@
-# Bienvenidos a la wiki de LTWA de Jose 
+# Bienvenidos a la wiki de LTWA de Jose  
 
-## Índice
-* [CV](##CV)
-* [Equipo](##Equipo)
-  * [Descripción técnica](###Descripción técnica)
-  * [Otros datos](###Otros datos)
-* [Enlaces](##Enlaces)
-* [Licencia](##Licencia)
+## Índice  
+* [CV](## CV)  
+* [Equipo](## Equipo)  
+  * [Descripción técnica](### Descripción técnica)  
+  * [Otros datos](### Otros datos)  
+* [Enlaces](## Enlaces)  
+* [Licencia](## Licencia)  
 
 ## CV
-* Formación académica  
+* **Formación académica**  
  Actualmente cursando Ingeniería de Sistemas Audiovisuales y Multimedia en Universidad Rey Juan Carlos I  
  Título de Bachillerato en modalidad tecnológica  
  Título de Educación Secundaria Obligatoria (ESO)  
-* Experiencia profesional
+* **Experiencia profesional**  
  Desempeño de competencias cara al público  
-* Idiomas  
+* **Idiomas**  
  a. Español nivel nativo  
  b. Inglés nivel avanzado  
  c. Francés nivel básico  
-* Otros  
+* **Otros**  
  Posesión de permiso de conducir tipo B  
 
 ## Equipo
-* ### Descripción técnica
+* ### Descripción técnica  
 |       |**Características**|  
 |---------|-------------|  
 |**Equipo**|HP Laptop 15-da 1004ns|  
