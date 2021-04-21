@@ -1,12 +1,12 @@
 # Bienvenidos a la wiki de LTWA de Jose  
 
 ## Índice  
-* [CV](## CV)  
-* [Equipo](## Equipo)  
-  * [Descripción técnica](### Descripción técnica)  
-  * [Otros datos](### Otros datos)  
-* [Enlaces](## Enlaces)  
-* [Licencia](## Licencia)  
+* [CV](#CV)  
+* [Equipo](#Equipo)  
+  * [Descripción técnica](#Descripción técnica)  
+  * [Otros datos](#Otros datos)  
+* [Enlaces](#Enlaces)  
+* [Licencia](#Licencia)  
 
 ## CV
 * **Formación académica**  
@@ -15,6 +15,8 @@
  Título de Educación Secundaria Obligatoria (ESO)  
 * **Experiencia profesional**  
  Desempeño de competencias cara al público  
+* **Aficiones**  
+ Sobre todo escuchar música y hacer deporte, y si se hacen las dos a la vez mejor. Aquí dejo una [playlist] (https://open.spotify.com/playlist/5RZlbi2k2C25W00YRXtoLr?si=66fedf7c884c4583) para entrenar duro, no recomendable para cardíacos ni gente floja.
 * **Idiomas**  
  a. Español nivel nativo  
  b. Inglés nivel avanzado  
@@ -40,7 +42,6 @@
 ## Enlaces
 * [Mi repositorio](https://github.com/JoseBonoko/2020-2021-LTAW-Practicas)
 * [Wiki principal de la asignatura](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
-* [Playlist de duro entrenamiento](https://open.spotify.com/playlist/5RZlbi2k2C25W00YRXtoLr?si=66fedf7c884c4583), no apto para gente floja.
 
 ## Licencia
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/es/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/3.0/es/88x31.png" /></a><br />Esta obra está bajo una <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/es/">Licencia Creative Commons Atribución-CompartirIgual 3.0 España</a>.
