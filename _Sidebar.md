@@ -1,4 +1,4 @@
-# [Página principal](https://github.com/JoseBonoko/2020-2021-LTAW-Practicas)
+# [Página principal](https://github.com/JoseBonoko/2020-2021-LTAW-Practicas/wiki)
 
 ## Documentación
 
