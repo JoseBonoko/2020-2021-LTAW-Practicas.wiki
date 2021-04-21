@@ -17,9 +17,9 @@
 * **Experiencia profesional**  
  Desempeño de competencias cara al público, facilidad de aprendizaje, habilidad en la resolución de problemas.  
 * **Conocimientos académicos**  
- - Lenguajes de programación: JavaScript, CSS, HTML, Python.  
- - Manejo de Microsoft Office.  
- - Arquitectura de ordenadores.  
+  - Lenguajes de programación: JavaScript, CSS, HTML, Python.  
+  - Manejo de Microsoft Office.  
+  - Arquitectura de ordenadores.  
 * **Aficiones**  
  Sobre todo escuchar música y hacer deporte, y si se hacen las dos a la vez mejor. Aquí dejo una *[playlist](https://open.spotify.com/playlist/5RZlbi2k2C25W00YRXtoLr?si=66fedf7c884c4583)* para entrenar duro, no recomendable para cardíacos ni gente floja.
 * **Idiomas**  
