@@ -1,6 +1,7 @@
 ## Equipo
 * ### Descripción técnica
 |       |**Características**|  
+|---------|-------------|  
 |**Equipo**|HP Laptop 15-da 1004ns|  
 |**Procesador**|intel Core i7-8565U (1,8 GHz) 8ª Generación|  
 |**Unidad de estado**| Unidad de estado sólido de 256 GB|  
