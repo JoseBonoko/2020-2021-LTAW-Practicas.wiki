@@ -1,3 +1,27 @@
+# Bienvenidos a la wiki de LTWA de Jose 
+
+## Índice
+* [CV](##CV)
+* [Equipo](##Equipo)
+  * [Descripción técnica](###Descripción técnica)
+  * [Otros datos](###Otros datos)
+* [Enlaces](##Enlaces)
+* [Licencia](##Licencia)
+
+## CV
+* Formación académica  
+ Actualmente cursando Ingeniería de Sistemas Audiovisuales y Multimedia en Universidad Rey Juan Carlos I  
+ Título de Bachillerato en modalidad tecnológica  
+ Título de Educación Secundaria Obligatoria (ESO)  
+* Experiencia profesional
+ Desempeño de competencias cara al público  
+* Idiomas  
+ a. Español nivel nativo  
+ b. Inglés nivel avanzado  
+ c. Francés nivel básico  
+* Otros  
+ Posesión de permiso de conducir tipo B  
+
 ## Equipo
 * ### Descripción técnica
 |       |**Características**|  
@@ -27,5 +51,5 @@ Tarea pendiente:
 - Índice de contenido: Enlaces a las diferentes secciones de la página principal
 - Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 - Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-- Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
+- Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
 - Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
