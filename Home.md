@@ -1,11 +1,11 @@
 ## Equipo
 * ### Descripción técnica
-|       |**Características**|
-|**Equipo**|HP Laptop 15-da 1004ns|
-|**Procesador**|intel Core i7-8565U (1,8 GHz) 8ª Generación|
-|**Unidad de estado**| Unidad de estado sólido de 256 GB|
-|**Sistema operativo**|Windows 10|
-|**RAM**|SODIMM SDRAM DDR4 de 16 384 MB|
+|       |**Características**|  
+|**Equipo**|HP Laptop 15-da 1004ns|  
+|**Procesador**|intel Core i7-8565U (1,8 GHz) 8ª Generación|  
+|**Unidad de estado**| Unidad de estado sólido de 256 GB|  
+|**Sistema operativo**|Windows 10|  
+|**RAM**|SODIMM SDRAM DDR4 de 16 384 MB|  
 
 * ### Otros datos
 1. Monitor LED HD, diagonal 39,62cm (15,6")
