@@ -16,7 +16,7 @@
  Título de Educación Secundaria Obligatoria (ESO)  
 * **Experiencia profesional**  
  Desempeño de competencias cara al público, facilidad de aprendizaje, habilidad en la resolución de problemas.  
-* **Conocimientos académicos*  
+* **Conocimientos académicos**  
  - Lenguajes de programación: JavaScript, CSS, HTML, Python.  
  - Manejo de Microsoft Office.  
  - Arquitectura de ordenadores.  
